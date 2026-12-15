@@ -1,0 +1,25 @@
+AWS-PDF-QUIZ-GENERATOR/
+│
+├── automation/
+│   └── deploy_aws.py
+│
+├── backend/
+│   ├── api_handler/
+│   │   └── lambda_function.py
+│   │
+│   └── quiz_worker/
+│       ├── lambda_function.py
+│       └── requirements.txt
+│
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── test/
+│   └── test_api.py
+│
+├── config/
+│   └── settings.json
+│
+└── README.md
