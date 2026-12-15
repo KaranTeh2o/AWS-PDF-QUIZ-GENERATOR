@@ -1,0 +1,12 @@
+{
+    "region": "ap-south-1",
+    "account_id": "083773014914",
+    "bucket_name": "pdf-quiz-083773014914-ap-south-1",
+    "table_name": "PDFQuizDatabase",
+    "secret_name": "pdf-quiz/gemini-api-key",
+    "secret_arn": "arn:aws:secretsmanager:ap-south-1:083773014914:secret:pdf-quiz/gemini-api-key-CE8OVV",
+    "lambda_role_name": "PDFQuizLambdaExecutionRole",
+    "lambda_role_arn": "arn:aws:iam::083773014914:role/PDFQuizLambdaExecutionRole",
+    "api_gateway_id": "2f09ncbo20",
+    "api_gateway_url": "https://2f09ncbo20.execute-api.ap-south-1.amazonaws.com/dev"
+}
