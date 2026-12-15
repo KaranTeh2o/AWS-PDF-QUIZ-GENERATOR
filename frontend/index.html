@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI PDF Quiz Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>AI Quiz Generator</h2>
+        <p>Turn your PDF notes into interactive quizzes.</p>
+    </header>
+
+    <main class="container">
+        <section class="upload-card">
+            <h1>Create Your Quiz</h1>
+            <p>Upload a PDF document to get started.</p>
+
+            <label for="pdfFile" class="upload-area" id="uploadArea">
+                <div class="upload-icon">📄</div>
+                <h3>Choose your PDF file</h3>
+                <p>Click here or drag and drop your PDF</p>
+                <span>Maximum file size: 10 MB</span>
+            </label>
+
+            <input type="file" id="pdfFile" accept=".pdf,application/pdf" hidden>
+
+            <div id="fileInfo"></div>
+
+            <button id="uploadButton" disabled>
+                Upload PDF
+            </button>
+
+            <div id="status"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
